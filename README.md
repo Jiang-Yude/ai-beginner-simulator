@@ -96,3 +96,13 @@ Agent 會輸出新手模擬卡，包含四要素設定、新手會怎麼問、�
 MIT，詳見 [LICENSE](LICENSE)。
 
 本技能包獨立公開版，原型來自江江教練教學班長技能包 v1.1 中的 AI 新手模擬器模組。
+
+---
+
+## 維護者
+
+江昱德（Jiang Yude）<br>
+隱性知識提煉師<br>
+AI 知識架構師
+
+[知識官網](https://jiangyude.com/) · [Threads](https://www.threads.com/@jiang_yude_coach)
